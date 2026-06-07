@@ -1,0 +1,15 @@
+    .hero-contact {
+        background: linear-gradient(135deg, #667eea, #764ba2);
+        padding: 80px 0;
+    }
+
+    .contact-icon {
+        font-size: 2rem;
+        color: #5f01d1;
+    }
+
+    .map-container {
+        height: 450px;
+        border-radius: 15px;
+        overflow: hidden;
+    }

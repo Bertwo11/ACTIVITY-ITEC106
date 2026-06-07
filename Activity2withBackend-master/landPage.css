@@ -1,0 +1,29 @@
+    .navbar-brand {
+        padding-left: 10px;
+        font-size: 40px;
+        font-weight: bold;
+    }
+
+    .nav-item {
+        margin-top: 20px;
+        padding-right: 1px;
+        font-size: 15px;
+    }
+
+    .hero-section {
+        background: linear-gradient(135deg, #667eea, #764ba2);
+        padding: 150px;
+;
+    }
+
+    .navbar {
+        background-color: #5f01d1;
+        position: fixed;
+        width: 100%;
+        z-index: 1000;
+    }
+
+    .card-icon {
+        font-size: 45px;
+        color: #5f01d1;
+    }

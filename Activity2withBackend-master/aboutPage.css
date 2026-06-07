@@ -1,0 +1,35 @@
+       .hero-about {
+           background: linear-gradient(135deg, #667eea, #764ba2);
+           padding: 80px 0;
+       }
+
+       .value-icon {
+           font-size: 3rem;
+           color: #5f01d1;
+       }
+
+       .timeline-item {
+           border-left: 3px solid #5f01d1;
+           padding-left: 25px;
+           margin-bottom: 30px;
+           position: relative;
+       }
+
+       .timeline-item::before {
+           content: '';
+           position: absolute;
+           left: -8px;
+           top: 5px;
+           width: 13px;
+           height: 13px;
+           background: #5f01d1;
+           border-radius: 50%;
+       }
+
+       .missionimg {
+           border: 10px solid transparent;
+           padding: 15px;
+       }
+       .aboutYahoo {
+           padding: 60px 0;
+       }
